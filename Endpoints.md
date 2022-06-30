@@ -130,6 +130,28 @@ $ curl http://localhost:8080/versions
     .......
 ```
 
+## `/memory/used`
+
+Percentage of physical memory used
+
+### Example
+
+```
+$ curl http://localhost:8080/memory/used
+60.712555840568946
+```
+
+## `/memory/free`
+
+Percentage of free physical memory
+
+### Example
+
+```
+$ curl http://localhost:8080/memory/free
+39.34199039024479
+```
+
 ## `/info`
 
 Version and copyright info about the server
