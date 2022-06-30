@@ -1,4 +1,4 @@
-Default URL `http://localhost:8080`.
+Default URL `http://localhost:8080`. You can change the default port by setting the environment variable `PORT`
 
 Most endpoints represent data from `systeminformation`. More information is available on <https://systeminformation.io>
 
