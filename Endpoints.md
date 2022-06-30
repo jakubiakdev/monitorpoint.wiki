@@ -80,7 +80,7 @@ $ curl http://localhost:8080/cpu/info
 
 Information about a system service provided (place name of the service of your choosing in :name)
 
-### Example:
+### Example
 
 ```
 $ curl http://localhost:8080/service/systemd
@@ -98,7 +98,7 @@ $ curl http://localhost:8080/service/systemd
 
 Information about mounted partitions
 
-### Example:
+### Example
 
 ```
 $ curl http://localhost:8080/storage
