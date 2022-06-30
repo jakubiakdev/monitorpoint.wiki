@@ -1,3 +1,7 @@
+Default URL `http://localhost:8080`
+
+***
+
 `/cpu/temp`
 
 CPU temperature in Celsius
@@ -53,5 +57,6 @@ Version numbers of popular services installed on the system
 ***
 
 `/info`
+
 Version and copyright info about the server
 
